@@ -3,7 +3,7 @@
 **Query-Whitened SVD, INT8 Sketches, and Horvitz-Thompson Importance Sampling Across NoPE, pRoPE, and Speculative Decoding on NVIDIA GB10 (SM 12.1)**
 
 **Author:** Zack Sample ([`@ZackSample`](https://x.com/ZackSample) · [samsoft.gg](https://samsoft.gg))  
-**Algorithmic Foundation (V2 & V3):** Stephane Fourdrinier ([`@SFourdrinier`](https://x.com/SFourdrinier) · [heartstudio.ai](https://heartstudio.ai))  
+**Algorithmic Lineage:** Original *Flat Inference (v1)* by Parzival ([`@whyarethis`](https://x.com/whyarethis) · [project89.org](https://project89.org)); **v3** Dyadic Tree-KV (*V2* in our report series) & **v6** Query-Whitened SVD + HT-SNIS (*V3* in our report series) by Stephane Fourdrinier ([`@SFourdrinier`](https://x.com/SFourdrinier) · [heartstudio.ai](https://heartstudio.ai))  
 **Technical Paper:** [**`Breaking_Out_of_the_Box_KV_V3.pdf`**](Breaking_Out_of_the_Box_KV_V3.pdf) · [**`Breaking_Out_of_the_Box_KV_V3.md`**](Breaking_Out_of_the_Box_KV_V3.md)  
 **Frozen V2 Baseline:** [github.com/ZackSample/certified-treekv-v2](https://github.com/ZackSample/certified-treekv-v2)
 
@@ -13,7 +13,7 @@
 
 ## Overview
 
-In [*Thinking Inside the Box*](https://github.com/ZackSample/certified-treekv-v2), we implemented and audited Stephane Fourdrinier's (`@SFourdrinier`) **V2 Certified Dyadic Tree-KV** on NVIDIA DGX Spark (GB10, SM 12.1). This repository implements his fundamentally new **V3 Certified Sub-Linear Attention** algorithm from scratch — replacing axis-aligned bounding boxes and deterministic cluster means with **query-whitened low-rank SVD (`r = d/8`) + INT8 key sketches**, **2-level $\sqrt{n}$ Gaussian MGF block proxies** under an $O(\sqrt{n})$ byte cap, **defensive Horvitz-Thompson self-normalized importance sampling (HT-SNIS)**, **deterministic Taylor ($\mathcal{B}_0$) & INT8 ($\mathcal{B}_8$) certificates**, and a **Robbins-Monro online conformal auditor** — and benchmarks **Stock Dense vs. V2 vs. V3** head-to-head inside TensorFold across two DGX Spark nodes.
+Building on **Parzival's (`@whyarethis`, [project89.org](https://project89.org))** original *Flat Inference (v1)* (Dec 25), our Paper #01 ([*Thinking Inside the Box*](https://github.com/ZackSample/certified-treekv-v2), referred to as **V2** in our report series) implemented **Stephane Fourdrinier's (`@SFourdrinier`) v3** Certified Dyadic Tree-KV revision on NVIDIA DGX Spark (GB10, SM 12.1). This repository (**V3** in our report series) implements Stephane's fundamentally new **v6** Certified Sub-Linear Attention formulation from scratch — replacing axis-aligned bounding boxes and deterministic cluster means with **query-whitened low-rank SVD (`r = d/8`) + INT8 key sketches**, **2-level $\sqrt{n}$ Gaussian MGF block proxies** under an $O(\sqrt{n})$ byte cap, **defensive Horvitz-Thompson self-normalized importance sampling (HT-SNIS)**, **deterministic Taylor ($\mathcal{B}_0$) & INT8 ($\mathcal{B}_8$) certificates**, and a **Robbins-Monro online conformal auditor** — and benchmarks **Stock Dense vs. V2 vs. V3** head-to-head inside TensorFold across two DGX Spark nodes.
 
 ## Headline Measured Results (Dual NVIDIA DGX Spark GB10, SM 12.1)
 
@@ -90,5 +90,6 @@ zig build -Doptimize=ReleaseFast -Dcuda-arch=sm_121
 
 ## Attribution & Citation
 
-- **V2 & V3 Algorithms, Complexity Bounds & Certificates:** Stephane Fourdrinier (`@SFourdrinier`, [heartstudio.ai](https://heartstudio.ai))
+- **Original Flat Inference (v1, Dec 25):** Parzival (`@whyarethis`, [project89.org](https://project89.org))
+- **v3 Dyadic Tree-KV (*V2* in our series) & v6 Query-Whitened SVD + HT-SNIS (*V3* in our series), Complexity Bounds & Certificates:** Stephane Fourdrinier (`@SFourdrinier`, [heartstudio.ai](https://heartstudio.ai))
 - **TensorFold SM 12.1 CUDA/Zig Implementation, Kernel Optimizations & Stock vs. V2 vs. V3 Study:** Zack Sample (`@ZackSample`, [samsoft.gg](https://samsoft.gg))
