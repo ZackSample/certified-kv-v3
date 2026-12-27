@@ -1,0 +1,12 @@
+{
+  "hardware": "NVIDIA GB10 (DGX Spark, SM 12.1, CUDA 13.0)",
+  "model_geometry": {"global_visits": 8, "q_heads": 24, "kv_heads": 8, "G": 3, "head_dim": 128, "rank_r": 16, "f": 0.10},
+  "rows": [
+    {"n": 16384,   "M": 128,  "L": 120,  "m_p": 128, "K_R": 779,  "S": 259,  "mgf_ms": 0.115, "scoreP_ms": 0.133, "gather_sample_ms": 0.303, "hot4_ms": 0.265, "cold8_ms": 0.131, "tail4_merge_ms": 0.173, "total_8visit_ms": 1.120, "v2_8visit_ms": 1.796, "dense_8visit_ms": null,   "rel_l2": 0.01127},
+    {"n": 65536,   "M": 256,  "L": 252,  "m_p": 256, "K_R": 1888, "S": 629,  "mgf_ms": 0.131, "scoreP_ms": 0.270, "gather_sample_ms": 0.487, "hot4_ms": 0.595, "cold8_ms": 0.403, "tail4_merge_ms": 0.368, "total_8visit_ms": 2.255, "v2_8visit_ms": null,  "dense_8visit_ms": null,   "rel_l2": 0.01730},
+    {"n": 131072,  "M": 256,  "L": 508,  "m_p": 256, "K_R": 1808, "S": 602,  "mgf_ms": 0.140, "scoreP_ms": 0.480, "gather_sample_ms": 0.554, "hot4_ms": 0.570, "cold8_ms": 0.495, "tail4_merge_ms": 0.409, "total_8visit_ms": 2.648, "v2_8visit_ms": 2.407, "dense_8visit_ms": 19.39,  "rel_l2": 0.03476},
+    {"n": 200000,  "M": 256,  "L": 777,  "m_p": 256, "K_R": 1359, "S": 453,  "mgf_ms": 0.149, "scoreP_ms": 0.934, "gather_sample_ms": 0.590, "hot4_ms": 0.641, "cold8_ms": 0.439, "tail4_merge_ms": 0.361, "total_8visit_ms": 3.114, "v2_8visit_ms": null,  "dense_8visit_ms": null,   "rel_l2": 0.05950},
+    {"n": 409600,  "M": 512,  "L": 798,  "m_p": 256, "K_R": 1443, "S": 481,  "mgf_ms": 0.298, "scoreP_ms": 1.093, "gather_sample_ms": 0.622, "hot4_ms": 0.573, "cold8_ms": 0.426, "tail4_merge_ms": 0.361, "total_8visit_ms": 3.374, "v2_8visit_ms": null,  "dense_8visit_ms": null,   "rel_l2": 0.03221},
+    {"n": 1048576, "M": 1024, "L": 1023, "m_p": 256, "K_R": 3072, "S": 1024, "mgf_ms": 0.716, "scoreP_ms": 1.398, "gather_sample_ms": 0.952, "hot4_ms": 0.573, "cold8_ms": 0.885, "tail4_merge_ms": 0.672, "total_8visit_ms": 5.196, "v2_8visit_ms": 3.011, "dense_8visit_ms": 152.48, "rel_l2": null}
+  ]
+}

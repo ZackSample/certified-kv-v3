@@ -1,0 +1,30 @@
+{
+  "label": "qwen38_27b_kvv3_abl_nosnis_128k",
+  "results": [
+    {
+      "ctx": 128000,
+      "test": "niah_single_20",
+      "pass": true,
+      "content": "COBALT-128-7492\n\nThe logistics review coordinates freight routing, customs clearance, and inventory buffers, optimizing pallet consolidation to reduce empty-mile transport while ensuring cold-chain compliance on refrigerated rail corridors. Concurrently, regional grid operators evaluate battery energy storage dispatch curves during shoulder-season wind ramps. Sub-second frequency response telemetry confirms clean droop tracking across inverter clusters, preventing transformer tap-changer hunting and maintaining stable grid performance under variable renewable energy conditions.",
+      "reasoning": "",
+      "prompt_tokens": 92576,
+      "completion_tokens": 96,
+      "ttft_s": 85.28171364602167,
+      "gen_s": 8.801070321002044,
+      "tok_s": 10.794141682211192
+    },
+    {
+      "ctx": 128000,
+      "test": "niah_multi_3",
+      "hits": 3,
+      "pass": true,
+      "content": "ALPHA-128-19\nBETA-128-53\nGAMMA-128-87",
+      "reasoning": "",
+      "prompt_tokens": 92599,
+      "completion_tokens": 31,
+      "ttft_s": 85.28805458499119,
+      "gen_s": 2.782961960998364,
+      "tok_s": 10.779881443021146
+    }
+  ]
+}

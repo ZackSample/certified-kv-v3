@@ -1,0 +1,13 @@
+{
+  "ctx": 128000,
+  "max_tokens": 160,
+  "hits": 3,
+  "pass": true,
+  "content": "ALPHA calibration key: ALPHA-128-19\nBETA override token: BETA-128-53\nGAMMA beacon ID: GAMMA-128-87",
+  "reasoning": "The user wants exact ALPHA calibration key, BETA override token, and GAMMA beacon ID from the document. I can read them directly from the IMPORTANT RECORD sections.\n\nFrom the document:\n- [IMPORTANT RECORD] Reactor sensor ALPHA calibration key is ALPHA-128-19.\n- [IMPORTANT RECORD] Substation BETA override token is BETA-128-53.\n- [IMPORTANT RECORD] Satellite GAMMA beacon ID is GAMMA-128-87.\n\nNeed answer concisely. Ensure exact strings. No extra.",
+  "prompt_tokens": 102423,
+  "completion_tokens": 155,
+  "ttft_s": 94.50874937500339,
+  "gen_s": 3.4568317650118843,
+  "tok_s": 44.54946334348746
+}

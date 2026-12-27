@@ -1,0 +1,55 @@
+{
+  "label": "qwen38_27b_kvv3_nomtp_16k_128k",
+  "results": [
+    {
+      "ctx": 16000,
+      "test": "niah_single_20",
+      "pass": true,
+      "content": "COBALT-16-7492\n\nThe logistics review coordinates freight routing, customs clearance, and inventory buffers, optimizing pallet consolidation to reduce empty-mile transport while ensuring cold-chain compliance on refrigerated rail corridors. Concurrently, regional grid operators evaluate battery energy storage dispatch curves during shoulder-season wind ramps. Sub-second frequency response telemetry confirms clean droop tracking across inverter clusters, preventing transformer tap-changer hunting and maintaining stable grid performance under variable renewable energy conditions.",
+      "reasoning": "",
+      "prompt_tokens": 11670,
+      "completion_tokens": 96,
+      "ttft_s": 8.740201598033309,
+      "gen_s": 8.30691750801634,
+      "tok_s": 11.436251763463778
+    },
+    {
+      "ctx": 16000,
+      "test": "niah_multi_3",
+      "hits": 3,
+      "pass": true,
+      "content": "ALPHA-16-19\nBETA-16-53\nGAMMA-16-87",
+      "reasoning": "",
+      "prompt_tokens": 11691,
+      "completion_tokens": 28,
+      "ttft_s": 8.747369964024983,
+      "gen_s": 2.362569232005626,
+      "tok_s": 11.428236529212409
+    },
+    {
+      "ctx": 128000,
+      "test": "niah_single_20",
+      "pass": true,
+      "content": "COBALT-128-7492\n\nThe logistics review coordinates freight routing, customs clearance, and pallet consolidation to reduce empty-mile transport while maintaining cold-chain compliance on refrigerated rail corridors. Grid operators evaluate battery energy storage dispatch curves during shoulder-season wind ramps. Sub-second frequency response telemetry confirms clean droop tracking across inverter clusters, ensuring stable operations without triggering transformer tap-changer hunting. These efforts optimize regional infrastructure efficiency and reliability.",
+      "reasoning": "",
+      "prompt_tokens": 92576,
+      "completion_tokens": 92,
+      "ttft_s": 84.93679252103902,
+      "gen_s": 8.455141511047259,
+      "tok_s": 10.762682077065401
+    },
+    {
+      "ctx": 128000,
+      "test": "niah_multi_3",
+      "hits": 3,
+      "pass": true,
+      "content": "ALPHA-128-19\nBETA-128-53\nGAMMA-128-87",
+      "reasoning": "",
+      "prompt_tokens": 92599,
+      "completion_tokens": 31,
+      "ttft_s": 85.08985102805309,
+      "gen_s": 2.788231840939261,
+      "tok_s": 10.759506996338589
+    }
+  ]
+}
